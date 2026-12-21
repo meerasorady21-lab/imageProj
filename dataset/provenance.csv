@@ -1,0 +1,41 @@
+name,type,source,original_file,note,size
+astronaut,clean,scikit-image data,astronaut.png,"NASA, public domain",512x512
+brick,clean,scikit-image data,brick.png,CC0 texture,512x512
+camera,clean,scikit-image data,camera.png,"cameraman, scikit-image (CC0)",512x512
+cell,clean,scikit-image data,cell.png,"microscopy, CC0",427x512
+chelsea,clean,scikit-image data,chelsea.png,"Stefan van der Walt, CC0",451x300
+coffee,clean,scikit-image data,coffee.png,"Rachel Michetti, CC0",512x341
+coins,clean,scikit-image data,coins.png,"Greek coins, Brooklyn Museum, public domain",384x303
+grass,clean,scikit-image data,grass.png,CC0 texture,512x512
+gravel,clean,scikit-image data,gravel.png,CC0 texture,512x512
+motorcycle,clean,scikit-image data,motorcycle_left.png,Middlebury stereo 2014,512x345
+phantom,clean,scikit-image data,phantom.png,"Shepp-Logan phantom, public domain",400x400
+rocket,clean,scikit-image data,rocket.jpg,"SpaceX launch, public domain",512x342
+ihc,clean,scikit-image data,ihc.png,"immunohistochemistry, CC0",512x512
+retina,clean,scikit-image data,retina.jpg,Hakan Lindgren / Wikimedia CC,512x512
+grace_hopper,clean,matplotlib sample_data,grace_hopper.jpg,"US Navy, public domain",437x512
+user_clean01,clean,student photo,clean01.jpeg,"own photo, good quality",386x512
+user_clean02,clean,student photo,clean02.jpeg,"own photo, good quality",386x512
+user_clean03,clean,student photo,clean03.jpeg,"own photo, good quality",386x512
+user_clean04,clean,student photo,clean04.jpeg,"own photo, good quality",512x386
+user_clean05,clean,student photo,clean05.jpeg,"own photo, good quality",386x512
+user_clean06,clean,student photo,clean06.jpeg,"own photo, good quality",288x512
+user_clean07,clean,student photo,clean07.jpeg,"own photo, good quality",512x316
+moon,real,scikit-image data,moon.png,low contrast (narrow histogram),512x512
+page,real,scikit-image data,page.png,"scanned page, uneven illumination",384x191
+text,real,scikit-image data,text.png,low-contrast noisy text,448x172
+hubble,real,scikit-image data,hubble_deep_field.jpg,very dark (low light),512x446
+clock_motion,real,scikit-image data,clock_motion.png,real motion blur,400x300
+microaneurysms,real,scikit-image data,microaneurysms.png,low contrast medical,102x102
+user_real01,real,student photo,real01.jpeg,"own photo, real degradation",325x512
+user_real02,real,student photo,real02.jpeg,"own photo, real degradation",288x512
+user_real03,real,student photo,real03.jpeg,"own photo, real degradation",384x512
+user_real04,real,student photo,real04.jpeg,"own photo, real degradation",288x512
+user_real05,real,student photo,real05.jpeg,"own photo, real degradation",288x512
+user_real06,real,student photo,real06.jpeg,"own photo, real degradation",288x512
+user_real07,real,student photo,real07.jpeg,"own photo, real degradation",288x512
+user_real08,real,student photo,real08.jpeg,"own photo, real degradation",288x512
+user_real09,real,student photo,real09.jpeg,"own photo, real degradation",288x512
+doc_arial,clean,synthetic (build_dataset.py),-,"rendered text page, font arial.ttf",400x512
+doc_times,clean,synthetic (build_dataset.py),-,"rendered text page, font times.ttf",400x512
+doc_courier,clean,synthetic (build_dataset.py),-,"rendered text page, font cour.ttf",400x512

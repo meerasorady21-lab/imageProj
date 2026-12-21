@@ -1,0 +1,2 @@
+page: 319 4-components vs 245 8-components; salt pixels (128x128 crop): 636 4-components vs 578 8-components
+8-adjacency merges diagonal touches, so it always gives <= components than 4-adjacency. Isolated noise impulses form 1-pixel components under both.

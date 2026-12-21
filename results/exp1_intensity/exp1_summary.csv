@@ -1,0 +1,41 @@
+degradation,method,mean_PSNR,mean_SSIM,worse_than_input_(SSIM)
+clean,none,inf,1.0,0/18
+clean,gamma 0.5,15.14,0.7877,18/18
+clean,gamma 1.5,20.35,0.8281,18/18
+clean,gamma auto,19.5,0.8196,15/18
+clean,min-max stretch,inf,0.9877,7/18
+clean,1-99% stretch,inf,0.9339,17/18
+clean,0.5-99.5% stretch,inf,0.9547,17/18
+clean,gamma auto + stretch,17.46,0.843,18/18
+clean,hist. equalization,13.43,0.6271,18/18
+clean,illum. correction + stretch,15.93,0.7572,18/18
+lowcontrast,none,15.08,0.6417,0/18
+lowcontrast,gamma 0.5,11.33,0.5451,16/18
+lowcontrast,gamma 1.5,13.05,0.6038,11/18
+lowcontrast,gamma auto,12.71,0.5798,14/18
+lowcontrast,min-max stretch,37.92,0.9792,0/18
+lowcontrast,1-99% stretch,27.55,0.9186,0/18
+lowcontrast,0.5-99.5% stretch,28.93,0.9381,0/18
+lowcontrast,gamma auto + stretch,23.71,0.9184,0/18
+lowcontrast,hist. equalization,13.15,0.6144,9/18
+lowcontrast,illum. correction + stretch,15.14,0.7056,4/18
+illum,none,19.75,0.9434,0/18
+illum,gamma 0.5,16.48,0.8066,16/18
+illum,gamma 1.5,14.22,0.6838,18/18
+illum,gamma auto,15.56,0.7831,13/18
+illum,min-max stretch,20.25,0.9436,2/18
+illum,1-99% stretch,19.45,0.9069,10/18
+illum,0.5-99.5% stretch,19.67,0.9149,10/18
+illum,gamma auto + stretch,14.81,0.8065,15/18
+illum,hist. equalization,11.51,0.6312,17/18
+illum,illum. correction + stretch,15.89,0.756,16/18
+lowlight_gauss,none,10.24,0.2744,0/18
+lowlight_gauss,gamma 0.5,15.26,0.353,6/18
+lowlight_gauss,gamma 1.5,8.7,0.1551,17/18
+lowlight_gauss,gamma auto,14.68,0.329,7/18
+lowlight_gauss,min-max stretch,15.4,0.3226,8/18
+lowlight_gauss,1-99% stretch,17.88,0.292,10/18
+lowlight_gauss,0.5-99.5% stretch,17.78,0.2986,10/18
+lowlight_gauss,gamma auto + stretch,11.61,0.2757,9/18
+lowlight_gauss,hist. equalization,11.39,0.2112,13/18
+lowlight_gauss,illum. correction + stretch,13.11,0.2546,10/18

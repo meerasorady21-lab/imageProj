@@ -1,0 +1,4 @@
+image,mean_before,range_1_99_before,entropy_before,noise_sigma_est_before,clipped_%_before,mean_after,range_1_99_after,entropy_after,noise_sigma_est_after,clipped_%_after,runtime_ms,decisions
+clock_motion,146.3,111.0,6.036,0.99,0.0,73.5,238.0,6.001,2.1,1.16,181.24,denoise:none; illumination:none; contrast:stretch; sharpen:none
+hubble,19.3,156.0,4.438,3.03,0.0,19.3,156.0,4.438,3.03,0.0,560.77,denoise:none; illumination:none; contrast:none; sharpen:none
+microaneurysms,99.3,48.0,4.352,0.77,0.0,156.3,219.0,4.32,3.53,1.19,13.05,denoise:none; illumination:none; contrast:stretch; sharpen:none

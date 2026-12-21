@@ -1,0 +1,5 @@
+image,degradation,PSNR_in,PSNR_out,SSIM_in,SSIM_out,MSE_out,runtime_ms,decisions,dSSIM,dPSNR
+brick,blur,27.68,10.75,0.8612,0.3738,5472.0,1677.88,denoise:none; illumination:none; contrast:stretch; sharpen:hfe,-0.4874,-16.93
+brick,lowcontrast,20.41,14.62,0.8201,0.7147,2245.6,600.23,denoise:none; illumination:none; contrast:stretch; sharpen:none,-0.1054,-5.79
+ihc,blur,26.94,14.13,0.6639,0.5937,2513.4,793.46,denoise:none; illumination:divide; contrast:stretch; sharpen:hfe,-0.0702,-12.81
+brick,blur_gauss,25.04,13.12,0.4802,0.4547,3172.0,539.26,denoise:gaussian; illumination:none; contrast:stretch; sharpen:none,-0.0255,-11.92

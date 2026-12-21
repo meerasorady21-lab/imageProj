@@ -1,0 +1,11 @@
+# core (the algorithms themselves only need numpy; Pillow only reads/writes files)
+numpy==2.5.5
+pillow==13.0.0
+matplotlib==3.11.2
+# interactive application
+streamlit==1.68.0
+# used ONLY for comparison / verification, never inside the pipeline
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+# writing the technical report (.docx)
+python-docx==1.2.0
